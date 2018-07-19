@@ -37,4 +37,4 @@ This copies the DoseNet service to the startup folder and updates other system e
 
 ## Location specific info/files
   * The config (`config.csv`) and public key (`id_rsa_lbl.pub`) files required for connecting to our data server and are provided by the DoseNet team when a new device is ready to be added to the network.
-  * Once received, these should be copied to ~/config/
+  * Once received, these should be copied to `~/config/`
