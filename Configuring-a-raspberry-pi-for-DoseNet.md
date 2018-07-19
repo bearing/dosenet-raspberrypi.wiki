@@ -19,8 +19,8 @@
 
 # DoseNet code
   * `cd ~; git clone https://github.com/bearing/dosenet-raspberrypi.git`
-  ** This will be enough to run all of our data acquisition for our sensors
+     * This will be enough to run all of our data acquisition for our sensors
   * `cd ~; git clone https://github.com/bearing/dosenet-web.git`
   * `cd ~; git clone https://github.com/bearing/dosenet-analysis.git`
-  ** These repos provide tools for hosting a jupyter notebook on the RPi that can be viewed when connected to the RPi over the AdHoc network and analyzing data
+     * These repos provide tools for hosting a jupyter notebook on the RPi that can be viewed when connected to the RPi over the AdHoc network and analyzing data
 
